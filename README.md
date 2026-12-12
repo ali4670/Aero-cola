@@ -1,5 +1,7 @@
 # Aero Cola
 
+![Project banner](./assets/banner.svg)
+
 A frontend landing/product website project built with **React + TypeScript + Vite**.
 
 ## Overview
